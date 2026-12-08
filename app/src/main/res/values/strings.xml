@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">回收站恢复</string>
+    <string name="title">回收站里的照片和视频</string>
+    <string name="hint">系统回收站会保留删除的媒体约 30 天，选中后可以恢复回相册。</string>
+    <string name="select_all">全选</string>
+    <string name="clear_all">取消全选</string>
+    <string name="restore_n">恢复所选（%1$d）</string>
+    <string name="restoring">正在恢复…</string>
+    <string name="restored">已恢复 %1$d 项</string>
+    <string name="restore_failed">恢复失败</string>
+    <string name="empty">回收站里没有照片或视频</string>
+    <string name="need_permission">需要媒体访问权限才能读取回收站</string>
+</resources>
